@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "tauri",
+    "fw_name": "Tauri",
+    "fw_icon": "🦀",
+    "fw_color": "#FFC131",
+    "id": "https://v2.tauri.app/release/tauri/v2.13.0/",
+    "title": "tauri vcrate 2.13.0",
+    "link": "https://v2.tauri.app/release/tauri/v2.13.0/",
+    "pub_date": "2026-12-02T17:55:19.112825+00:00",
+    "description": "tauri@2.13.0 ← tauri releases View on GitHub Nov 28, 2026 New Features Section titled “New Features” df7c8a8a1 ( #16647 by @lucasfernog ) Added RunEvent::ActivityRequested on Android, emitted when the system creates an activity that is not attached to a window, for instance when the app is launched again while a foreground service kept its process alive. Pass its activity_id to the new WebviewWindowBuilder::activity_id (or WindowBuilder::activity_id ) to attach a window to that activity. 337565435 ( #16548 by @wdceng ) On Android, Tauri's back callback is now enabled only while the webview can go back or a back-button listener is registered. At the first page the system handles back itself, so Android 16 plays its predictive back-to-home animation. Plugins get Plugin#onWebViewHistoryChange",
+    "summary_ja": "Tauri 2.13.0ではAndroidで新たにRunEvent::ActivityRequestedが追加され、フォアグラウンドサービス実行中にアプリが再起動された場合のアクティビティ管理が可能になりました。またAndroidのバック機能が改善され、WebView履歴がない場合はシステムが直接処理するようになり、Android 16の予測的なバックアニメーションに対応します。プラグインはPlugin#onWebViewHistoryChangeで履歴変化を監視できるようになりました。",
+    "fetched_at": "2026-12-02T17:55:19.406020+00:00",
+    "fw_total_in_window": 1
+  }
+]
