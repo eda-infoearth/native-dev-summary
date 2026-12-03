@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:55:25 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:53:24 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🍎 App Store — App Store Award winners announced</title>
+      <link>https://developer.apple.com/news/?id=asa-winners-2026</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/?id=asa-winners-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:05 +0900</pubDate>
+      <description>要約失敗</description>
+    </item>
     <item>
       <title>🦀 Tauri — tauri vcrate 2.13.0</title>
       <link>https://v2.tauri.app/release/tauri/v2.13.0/</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=o5spbekm</guid>
       <pubDate>Tue, 01 Sep 2026 22:00:01 +0900</pubDate>
       <description>Swiggyは食品配達サービスから複数事業を統合したオンデマンド便利プラットフォームへ成長し、2024年からネイティブツールへの移行を完了しました。HybridアプリだったInstamartとDineoutをネイティブ化することで、パフォーマンス制限を解決し、数百万ユーザーへのシームレスなモバイル体験を実現しました。ネイティブ移行により、予期しない設計への好影響を含むパフォーマンス改善が得られたとのことです。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Tax and price updates for apps, In-App Purchases, and subscriptions</title>
-      <link>https://developer.apple.com/news/?id=artln8br</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=artln8br</guid>
-      <pubDate>Fri, 28 Aug 2026 04:00:43 +0900</pubDate>
-      <description>App Storeは税制変更に対応するため、2024年8月27日より複数国で売上金を調整します。モロッコ（VAT 20%導入）、コンゴ共和国（VAT 18%導入）、タンザニア（デジタル売上税率引き上げ）が対象となり、開発者の収益に反映されます。調整には公開されている信頼できる金融情報源のレート情報が使用されます。</description>
     </item>
   </channel>
 </rss>

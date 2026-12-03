@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/?id=asa-winners-2026",
+    "title": "App Store Award winners announced",
+    "link": "https://developer.apple.com/news/?id=asa-winners-2026",
+    "pub_date": "Thu, 03 Dec 2026 06:00:05 PST",
+    "description": "UPDATE Join us in celebrating the outstanding work of these developers from around the world. Meet the winners",
+    "summary_ja": "要約失敗",
+    "fetched_at": "2026-12-03T21:53:23.457622+00:00",
+    "fw_total_in_window": 1
+  }
+]
