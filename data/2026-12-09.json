@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/?id=z7a901rb",
+    "title": "Hello Developer: December 2026",
+    "link": "https://developer.apple.com/news/?id=z7a901rb",
+    "pub_date": "Tue, 08 Dec 2026 09:00:55 PST",
+    "description": "In this edition: Watch a new agentic coding video series. Meet this year's App Store Award winners. Catch up on Touch on Mac Group Labs. Explore new documentation for Foundation Models and Siri. Read now",
+    "summary_ja": "要約失敗",
+    "fetched_at": "2026-12-09T07:16:11.540273+00:00",
+    "fw_total_in_window": 1
+  }
+]

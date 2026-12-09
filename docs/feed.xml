@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:56:24 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:16:12 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🍎 App Store — Hello Developer: December 2026</title>
+      <link>https://developer.apple.com/news/?id=z7a901rb</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/?id=z7a901rb</guid>
+      <pubDate>Wed, 09 Dec 2026 02:00:55 +0900</pubDate>
+      <description>要約失敗</description>
+    </item>
     <item>
       <title>🍎 App Store — App Store Award winners announced</title>
       <link>https://developer.apple.com/news/?id=asa-winners-2026</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=w5ngl9k2</guid>
       <pubDate>Wed, 02 Sep 2026 00:00:41 +0900</pubDate>
       <description>macOS 26.4以降、Rosettaに依存するアプリ起動時にユーザーへの更新通知が表示されるようになります。macOS 27では Rosettaサポートが終了し、Intel専用アプリはApple silicon Macで動作しなくなるため、開発者はApple silicon対応版への更新が必須です。ただし、古いゲームタイトルについてはRosetta機能が継続サポートされます。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — “The impact was the biggest surprise“: Swiggy’s transition to native pays off</title>
-      <link>https://developer.apple.com/news/?id=o5spbekm</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=o5spbekm</guid>
-      <pubDate>Tue, 01 Sep 2026 22:00:01 +0900</pubDate>
-      <description>Swiggyは食品配達サービスから複数事業を統合したオンデマンド便利プラットフォームへ成長し、2024年からネイティブツールへの移行を完了しました。HybridアプリだったInstamartとDineoutをネイティブ化することで、パフォーマンス制限を解決し、数百万ユーザーへのシームレスなモバイル体験を実現しました。ネイティブ移行により、予期しない設計への好影響を含むパフォーマンス改善が得られたとのことです。</description>
     </item>
   </channel>
 </rss>
