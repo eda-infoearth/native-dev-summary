@@ -1,0 +1,29 @@
+[
+  {
+    "fw_id": "react-native",
+    "fw_name": "React Native",
+    "fw_icon": "⚛️",
+    "fw_color": "#61DAFB",
+    "id": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+    "title": "React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default",
+    "link": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+    "pub_date": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "description": "Today we are excited to release React Native 0.89! This release makes Swift Package Manager the default for new projects, improves support for iPhone Duo, adds structuredClone as a global, and turns on the Shared Animation Backend by default. It also ships a useAppState hook and new React Native DevTools features, and continues removing the Legacy Architecture on iOS and Android. Highlights ​ Swift Package Manager is the default for new projects iPhone Duo improvements structuredClone and DOMException Shared Animation Backend by default The useAppState hook Performance screenshots and React DevTools 8 Breaking Changes ​ Minimum toolchain requirements API changes Packages tooling Swift Package Manager default for new projects ​ In React Native 0.89, new apps created with the Community CLI u",
+    "summary_ja": "React Native 0.89では、新規プロジェクトのデフォルトパッケージマネージャーがSwift Package Managerに変更され、iPhone Duoのサポート改善、`structuredClone`のグローバル追加、Shared Animation Backendのデフォルト有効化が行われました。また`useAppState`フックの追加やReact DevTools 8の新機能も搭載されています。iOSとAndroidのLegacy Architectureの削除が継続されており、最小ツールチェーン要件とAPI仕様に変更があるため、アップグレード時の確認が必要です。",
+    "fetched_at": "2026-12-10T10:54:46.550636+00:00",
+    "fw_total_in_window": 1
+  },
+  {
+    "fw_id": "google-play",
+    "fw_name": "Google Play",
+    "fw_icon": "▶️",
+    "fw_color": "#01875F",
+    "id": "https://support.google.com/googleplay/android-developer/topic/18850941#2027-02-15",
+    "title": "Product Requirements（適用期限: 2027-02-15）",
+    "link": "https://support.google.com/googleplay/android-developer/topic/18850941",
+    "pub_date": "2026-12-09",
+    "description": "Product Requirements Memory usage optimization : Apps and games will need to stay below specified 90th percentile thresholds for anonymous RSS and swap, and bitmap memory usage. DEX code optimization : Apps with 10 MB of DEX code and games with 50 MB must achieve a minimum of 25% coverage across applicable optimization, shrinking, and obfuscation metrics using tools like R8 to reduce installation size and runtime memory usage. Announced 2026-12-09",
+    "summary_ja": "Google Play のアプリ・ゲーム向け新要件（2027年2月15日適用）では、メモリ使用量を90パーセンタイル以下に抑える必要があります。さらに、アプリは10MB以上、ゲームは50MB以上のDEXコードを有する場合、R8などのツールを使用した最適化・圧縮・難読化で25%以上のカバレッジ達成が必須となります。",
+    "fetched_at": "2026-12-10T10:54:53.446821+00:00"
+  }
+]

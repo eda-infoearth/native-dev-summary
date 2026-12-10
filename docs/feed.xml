@@ -5,9 +5,23 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:16:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:54:56 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>⚛️ React Native — React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default</title>
+      <link>https://reactnative.dev/blog/2026/12/09/react-native-0.89</link>
+      <guid isPermaLink="true">https://reactnative.dev/blog/2026/12/09/react-native-0.89</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <description>React Native 0.89では、新規プロジェクトのデフォルトパッケージマネージャーがSwift Package Managerに変更され、iPhone Duoのサポート改善、`structuredClone`のグローバル追加、Shared Animation Backendのデフォルト有効化が行われました。また`useAppState`フックの追加やReact DevTools 8の新機能も搭載されています。iOSとAndroidのLegacy Architectureの削除が継続されており、最小ツールチェーン要件とAPI仕様に変更があるため、アップグレード時の確認が必要です。</description>
+    </item>
+    <item>
+      <title>▶️ Google Play — Product Requirements（適用期限: 2027-02-15）</title>
+      <link>https://support.google.com/googleplay/android-developer/topic/18850941</link>
+      <guid isPermaLink="true">https://support.google.com/googleplay/android-developer/topic/18850941#2027-02-15</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Google Play のアプリ・ゲーム向け新要件（2027年2月15日適用）では、メモリ使用量を90パーセンタイル以下に抑える必要があります。さらに、アプリは10MB以上、ゲームは50MB以上のDEXコードを有する場合、R8などのツールを使用した最適化・圧縮・難読化で25%以上のカバレッジ達成が必須となります。</description>
+    </item>
     <item>
       <title>🍎 App Store — Hello Developer: December 2026</title>
       <link>https://developer.apple.com/news/?id=z7a901rb</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="true">https://expo.dev/changelog/expo-go-57-login</guid>
       <pubDate>Thu, 03 Sep 2026 13:30:00 +0900</pubDate>
       <description>Expo Go がExpo SDK 57に対応し、開発モードの実行時に Expo CLI とExpo Go アプリの両方へのログインが必須となりました。ログインが不足している場合、アプリ側でその旨が通知されるため、`npx expo login`コマンドまたはアプリの設定画面から適切にログインしてください。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Hello Developer: September 2026</title>
-      <link>https://developer.apple.com/news/?id=ote61lrx</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=ote61lrx</guid>
-      <pubDate>Thu, 03 Sep 2026 00:00:02 +0900</pubDate>
-      <description>要約失敗</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Upcoming changes to Rosetta support for Intel-based macOS apps</title>
-      <link>https://developer.apple.com/news/?id=w5ngl9k2</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=w5ngl9k2</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:41 +0900</pubDate>
-      <description>macOS 26.4以降、Rosettaに依存するアプリ起動時にユーザーへの更新通知が表示されるようになります。macOS 27では Rosettaサポートが終了し、Intel専用アプリはApple silicon Macで動作しなくなるため、開発者はApple silicon対応版への更新が必須です。ただし、古いゲームタイトルについてはRosetta機能が継続サポートされます。</description>
     </item>
   </channel>
 </rss>
