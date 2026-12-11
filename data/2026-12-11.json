@@ -1,0 +1,30 @@
+[
+  {
+    "fw_id": "react-native",
+    "fw_name": "React Native",
+    "fw_icon": "⚛️",
+    "fw_color": "#61DAFB",
+    "id": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+    "title": "Scaling React Native Binary Downloads with a Maven Proxy",
+    "link": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+    "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "description": "We're introducing a caching proxy at repo.reactnative.dev to help distribute React Native's precompiled binaries. Working with Sonatype and with support from the React Foundation, we're changing how these downloads are delivered as demand grows. The proxy is already serving over 240 TB of data and handling more than 12 million requests a week. Growing faster with coding agents ​ Download traffic and the number of React Native installations continue to grow, and over the past year that growth has sped up sharply: the react-native package went from 0.63 million downloads a day on npm in November 2025 to 3.05 million a day in November 2026. We believe much of this growth comes from developers working with AI coding agents. Coding agents have made building apps much more accessible, and the nu",
+    "summary_ja": "React Nativeのプリコンパイルバイナリ配信を高速化するため、Sonatypeと協力してrepo.reactnative.devに新しいキャッシングプロキシを導入しました。このプロキシは既に週1200万以上のリクエストと240TB以上のデータを処理しており、AI コーディングエージェントの普及に伴うダウンロード需要の急増（1日あたり63万から305万ダウンロードに増加）に対応しています。",
+    "fetched_at": "2026-12-11T11:50:37.604794+00:00",
+    "fw_total_in_window": 1
+  },
+  {
+    "fw_id": "dioxus",
+    "fw_name": "Dioxus",
+    "fw_icon": "🧩",
+    "fw_color": "#EB4E3D",
+    "id": "https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12",
+    "title": "v0.7.12",
+    "link": "https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12",
+    "pub_date": "2026-12-10T13:58:01Z",
+    "description": "What's Changed Backport CLI toolchain fixes to v0.7 by @nicoburns in #6212 dx: fix wasm hot-patch \"table index is out of bounds\" with v0 mangling by @nicoburns in #6213 ci: run CI on the v0.7 branch by @nicoburns in #6215 release v0.7.12 by @nicoburns in #6214 Full Changelog : v0.7.11...v0.7.12",
+    "summary_ja": "Dioxus v0.7.12では、CLIツールチェーンの修正がv0.7ブランチにバックポートされ、wasmホットパッチの「table index is out of bounds」エラーがv0マングリングで解決されました。また、v0.7ブランチでのCI実行が追加され、より安定したリリースプロセスが確立されています。",
+    "fetched_at": "2026-12-11T11:50:42.293554+00:00",
+    "fw_total_in_window": 1
+  }
+]

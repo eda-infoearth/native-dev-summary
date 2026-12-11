@@ -5,9 +5,23 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:54:56 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:50:46 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>⚛️ React Native — Scaling React Native Binary Downloads with a Maven Proxy</title>
+      <link>https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads</link>
+      <guid isPermaLink="true">https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <description>React Nativeのプリコンパイルバイナリ配信を高速化するため、Sonatypeと協力してrepo.reactnative.devに新しいキャッシングプロキシを導入しました。このプロキシは既に週1200万以上のリクエストと240TB以上のデータを処理しており、AI コーディングエージェントの普及に伴うダウンロード需要の急増（1日あたり63万から305万ダウンロードに増加）に対応しています。</description>
+    </item>
+    <item>
+      <title>🧩 Dioxus — v0.7.12</title>
+      <link>https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12</link>
+      <guid isPermaLink="true">https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.12</guid>
+      <pubDate>Thu, 10 Dec 2026 22:58:01 +0900</pubDate>
+      <description>Dioxus v0.7.12では、CLIツールチェーンの修正がv0.7ブランチにバックポートされ、wasmホットパッチの「table index is out of bounds」エラーがv0マングリングで解決されました。また、v0.7ブランチでのCI実行が追加され、より安定したリリースプロセスが確立されています。</description>
+    </item>
     <item>
       <title>⚛️ React Native — React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default</title>
       <link>https://reactnative.dev/blog/2026/12/09/react-native-0.89</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=k1mtkt1k</guid>
       <pubDate>Thu, 10 Sep 2026 08:00:38 +0900</pubDate>
       <description>iOS 27など最新OSがリリース予定となり、アプリ提出の受付が開始されました。Apple Intelligence、Foundation Modelsフレームワーク、新しいApp Store機能など最新技術の活用が可能になります。macOS 27はApple silicon専用となり、Intel Macとのサポートが終了するため、Xcodeのビルドアーキテクチャをarm64のみに設定して再提出が必要です。</description>
-    </item>
-    <item>
-      <title>🚀 Expo — Connect PostHog to your Expo app in one command</title>
-      <link>https://expo.dev/changelog/posthog-integration</link>
-      <guid isPermaLink="true">https://expo.dev/changelog/posthog-integration</guid>
-      <pubDate>Wed, 09 Sep 2026 22:45:39 +0900</pubDate>
-      <description>Expoで1コマンドを実行するだけでPostHogのアナリティクス、セッションリプレイ、エラー追跡を設定できるようになりました。従来は複数パッケージのインストールやキー設定に手間がかかっていましたが、新機能では自動的にPostHog組織とプロジェクトを作成し、SDKをインストール、環境変数を設定します。データリージョンと必要な機能を選択でき、既存ユーザーはブラウザで一度リンクするだけで利用開始できます。</description>
-    </item>
-    <item>
-      <title>🚀 Expo — Login now required for running projects in Expo Go</title>
-      <link>https://expo.dev/changelog/expo-go-57-login</link>
-      <guid isPermaLink="true">https://expo.dev/changelog/expo-go-57-login</guid>
-      <pubDate>Thu, 03 Sep 2026 13:30:00 +0900</pubDate>
-      <description>Expo Go がExpo SDK 57に対応し、開発モードの実行時に Expo CLI とExpo Go アプリの両方へのログインが必須となりました。ログインが不足している場合、アプリ側でその旨が通知されるため、`npx expo login`コマンドまたはアプリの設定画面から適切にログインしてください。</description>
     </item>
   </channel>
 </rss>
