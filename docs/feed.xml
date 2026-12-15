@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:19:08 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:18:16 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🦀 Tauri — tauri vcrate 2.13.1</title>
+      <link>https://v2.tauri.app/release/tauri/v2.13.1/</link>
+      <guid isPermaLink="true">https://v2.tauri.app/release/tauri/v2.13.1/</guid>
+      <pubDate>Wed, 16 Dec 2026 01:18:07 +0900</pubDate>
+      <description>Tauri 2.13.1ではAndroidビルド時の環境変数変更検出の改善、トレイアイコン削除時のコールバック処理の修正、バックグラウンドスレッドでのウィンドウアクセス時のデッドロック解決、コマンドラッパーのインライン化防止などのバグ修正が含まれています。特にAndroidプロジェクトでターゲットディレクトリを共有する場合、ビルド時の再実行がより確実になりました。</description>
+    </item>
     <item>
       <title>⚛️ React Native — Scaling React Native Binary Downloads with a Maven Proxy</title>
       <link>https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=vn8abkxx</guid>
       <pubDate>Thu, 10 Sep 2026 08:05:23 +0900</pubDate>
       <description>iPhone Duo向けのアプリ開発に向けて、Apple Developerが新しいビデオコンテンツ、Group Labsへの登録、およびApple Developer Forumsでのセッションを提供しています。開発者は二つのディスプレイ対応アプリの実装方法を学び、コミュニティサポートを活用できます。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — App Store submissions now open for the latest OS releases</title>
-      <link>https://developer.apple.com/news/?id=k1mtkt1k</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=k1mtkt1k</guid>
-      <pubDate>Thu, 10 Sep 2026 08:00:38 +0900</pubDate>
-      <description>iOS 27など最新OSがリリース予定となり、アプリ提出の受付が開始されました。Apple Intelligence、Foundation Modelsフレームワーク、新しいApp Store機能など最新技術の活用が可能になります。macOS 27はApple silicon専用となり、Intel Macとのサポートが終了するため、Xcodeのビルドアーキテクチャをarm64のみに設定して再提出が必要です。</description>
     </item>
   </channel>
 </rss>
