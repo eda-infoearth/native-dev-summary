@@ -1,5 +1,19 @@
 [
   {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+    "title": "Get ready with the latest beta releases",
+    "link": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+    "pub_date": "Tue, 15 Dec 2026 10:00:13 PST",
+    "description": "UPDATE The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available. Get your apps ready by confirming they work as expected on these releases. And make sure to build and test with the latest version of Xcode to take advantage of the advancements in the latest SDKs. View downloads and release notes Learn about testing a beta OS Learn about sending feedback",
+    "summary_ja": "iOS 27.4、iPadOS 27.4、macOS 27.4、tvOS 27.4、visionOS 27.4、watchOS 27.4のベータ版がリリースされました。開発者は最新のXcodeを使用してアプリをビルド・テストし、各OSでの動作確認を実施してください。最新SDKの改善機能を活用するため、ダウンロード、リリースノート、テストガイドをご確認ください。",
+    "fetched_at": "2026-12-16T09:59:44.327644+00:00",
+    "fw_total_in_window": 1
+  },
+  {
     "fw_id": "tauri",
     "fw_name": "Tauri",
     "fw_icon": "🦀",

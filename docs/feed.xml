@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:18:16 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:59:46 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🍎 App Store — Get ready with the latest beta releases</title>
+      <link>https://developer.apple.com/news/get-ready-with-latest-beta-27-4</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/get-ready-with-latest-beta-27-4</guid>
+      <pubDate>Wed, 16 Dec 2026 03:00:13 +0900</pubDate>
+      <description>iOS 27.4、iPadOS 27.4、macOS 27.4、tvOS 27.4、visionOS 27.4、watchOS 27.4のベータ版がリリースされました。開発者は最新のXcodeを使用してアプリをビルド・テストし、各OSでの動作確認を実施してください。最新SDKの改善機能を活用するため、ダウンロード、リリースノート、テストガイドをご確認ください。</description>
+    </item>
     <item>
       <title>🦀 Tauri — tauri vcrate 2.13.1</title>
       <link>https://v2.tauri.app/release/tauri/v2.13.1/</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://flet.dev/blog/flet-1-0</guid>
       <pubDate>Tue, 15 Sep 2026 09:00:00 +0900</pubDate>
       <description>Flet 1.0がリリースされ、Pythonでのクロスプラットフォームアプリ開発がさらに容易になりました。ブラウザ上でアプリを構築・共有できるFlet Studioと、AIコーディングアシスタント向けのFlet MCPサーバーが新たに提供されます。GitHubで16,700以上のスター、900万回以上のPyPI ダウンロード、6,000人以上のDiscordコミュニティを達成し、プロダクション対応レベルの成熟度に到達しています。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Get ready for iPhone Duo</title>
-      <link>https://developer.apple.com/news/?id=vn8abkxx</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=vn8abkxx</guid>
-      <pubDate>Thu, 10 Sep 2026 08:05:23 +0900</pubDate>
-      <description>iPhone Duo向けのアプリ開発に向けて、Apple Developerが新しいビデオコンテンツ、Group Labsへの登録、およびApple Developer Forumsでのセッションを提供しています。開発者は二つのディスプレイ対応アプリの実装方法を学び、コミュニティサポートを活用できます。</description>
     </item>
   </channel>
 </rss>
