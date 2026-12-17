@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "expo",
+    "fw_name": "Expo",
+    "fw_icon": "🚀",
+    "fw_color": "#aaaaff",
+    "id": "https://expo.dev/changelog/sdk-59-beta",
+    "title": "Expo SDK 59 Beta is now available",
+    "link": "https://expo.dev/changelog/sdk-59-beta",
+    "pub_date": "2026-12-16T21:00:00.000Z",
+    "description": "The SDK 59 beta period begins today and will last approximately three weeks. The beta is an opportunity for developers to test out the SDK and ensure that the new release does not introduce any regressions for their particular systems and app configurations. We will be continuously releasing fixes and improvements during the beta period. SDK 59 beta includes React Native 0.89 (0.89.1), makes Swift Package Manager the default for new iOS projects created with create-expo-app , and moves Expo Modules 2.0 to public beta, with about 30 Expo packages already migrated to it. Beta packages are published on npm under the next tag ( expo@59.0.2 ). We plan to release SDK 59 stable in early January. The full release notes for SDK 59 won't be available until the stable release, but you can browse the ",
+    "summary_ja": "Expo SDK 59のベータ版が利用可能になり、約3週間のベータ期間中に開発者は新機能をテストできます。主な変更点としてReact Native 0.89への更新、iOS向けSwift Package Managerのデフォルト化、Expo Modules 2.0の公開ベータ化（約30パッケージが移行済み）が含まれます。ベータパッケージはnpmの「next」タグで公開されており、安定版は2025年1月上旬にリリース予定です。",
+    "fetched_at": "2026-12-17T02:54:49.836850+00:00",
+    "fw_total_in_window": 1
+  }
+]
