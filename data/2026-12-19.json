@@ -1,0 +1,30 @@
+[
+  {
+    "fw_id": "crux",
+    "fw_name": "Crux",
+    "fw_icon": "🦞",
+    "fw_color": "#E05A4E",
+    "id": "https://github.com/redbadger/crux/releases/tag/crux_http-v0.20.1",
+    "title": "crux_http-v0.20.1: Merge pull request #735 from redbadger/backport/crux_http-0.20.1",
+    "link": "https://github.com/redbadger/crux/releases/tag/crux_http-v0.20.1",
+    "pub_date": "2026-12-18T09:55:22Z",
+    "description": "[crux_http-v0.20.1: Merge pull request #735 from redbadger/backport/crux_http-0.20.1]\nchore(release): crux_http 0.20.1",
+    "summary_ja": "要約失敗",
+    "fetched_at": "2026-12-19T01:46:10.540419+00:00",
+    "fw_total_in_window": 1
+  },
+  {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/?id=35iax50x",
+    "title": "Dive into agentic coding",
+    "link": "https://developer.apple.com/news/?id=35iax50x",
+    "pub_date": "Fri, 18 Dec 2026 12:00:07 PST",
+    "description": "Explore what it takes to work effectively with agents. Learn to set intent, prototype your work, tune performance, and scale beyond a single task. What has changed? | Agentic coding practice (Episode 1) Prototype with intention | Agentic coding practice (Episode 2) Plans and Validations | Agentic coding practice (Episode 3) Performance is the feature | Agentic coding practice (Episode 4) Beyond the task | Agentic coding practice (Episode 5)",
+    "summary_ja": "エージェント型AIとの効果的な連携方法を5つのエピソードで解説するガイドで、意図的なプロトタイピング、計画と検証、パフォーマンス最適化、複数タスクの拡張が学べます。従来のコーディング手法からアgentic codingへの実装パラダイムシフトが主な変更点となり、開発者は単一タスク型から複数タスク対応型エージェントの構築を検討する必要があります。",
+    "fetched_at": "2026-12-19T01:46:12.315277+00:00",
+    "fw_total_in_window": 1
+  }
+]

@@ -5,9 +5,23 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:50:57 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:46:14 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🦞 Crux — crux_http-v0.20.1: Merge pull request #735 from redbadger/backport/crux_http-0.20.1</title>
+      <link>https://github.com/redbadger/crux/releases/tag/crux_http-v0.20.1</link>
+      <guid isPermaLink="true">https://github.com/redbadger/crux/releases/tag/crux_http-v0.20.1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:55:22 +0900</pubDate>
+      <description>要約失敗</description>
+    </item>
+    <item>
+      <title>🍎 App Store — Dive into agentic coding</title>
+      <link>https://developer.apple.com/news/?id=35iax50x</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/?id=35iax50x</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:07 +0900</pubDate>
+      <description>エージェント型AIとの効果的な連携方法を5つのエピソードで解説するガイドで、意図的なプロトタイピング、計画と検証、パフォーマンス最適化、複数タスクの拡張が学べます。従来のコーディング手法からアgentic codingへの実装パラダイムシフトが主な変更点となり、開発者は単一タスク型から複数タスク対応型エージェントの構築を検討する必要があります。</description>
+    </item>
     <item>
       <title>🚀 Expo — Expo SDK 59 Beta is now available</title>
       <link>https://expo.dev/changelog/sdk-59-beta</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=likeohx4</guid>
       <pubDate>Thu, 17 Sep 2026 02:02:58 +0900</pubDate>
       <description>iOS 27では、StoreKit 2を使用して複数のサブスクリプションを1つのアプリ内課金として提供できる「Bundles」と「Suites」の新機能が追加されます。Bundlesは単一アプリ、複数アプリ、または異なる開発者のアプリ横断で複数のサブスクリプションを束ねて販売でき、Suitesは単一開発者の複数アプリで機能する1つのサブスクリプションを提供できます。これらの機能を利用するには事前にアクセスリクエストが必要で、開発者は今からStoreKit 2への対応準備を進める必要があります。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Updates to App Tracking Transparency in the European Union</title>
-      <link>https://developer.apple.com/news/?id=idsft9ai</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=idsft9ai</guid>
-      <pubDate>Thu, 17 Sep 2026 02:00:11 +0900</pubDate>
-      <description>iOS 27.2およびiPadOS 27.2より、EU地域の開発者はApp Tracking Transparencyのシステムプロンプトの代替版を選択できるようになります。ユーザーの追跡許可を求める要件は変わりませんが、ドイツ、フランス、イタリア、ポーランド、ルーマニアでは法的要件により代替版のみの使用が必須となります。</description>
-    </item>
-    <item>
-      <title>🚀 Expo — Expo SDK 58 Beta is now available</title>
-      <link>https://expo.dev/changelog/sdk-58-beta</link>
-      <guid isPermaLink="true">https://expo.dev/changelog/sdk-58-beta</guid>
-      <pubDate>Wed, 16 Sep 2026 05:17:00 +0900</pubDate>
-      <description>Expo SDK 58ベータが3～4週間の期間で利用可能になり、iOS 27対応やReact Native 0.88 RC（リリース候補版）が含まれています。開発者はベータ期間中にテストを行い、回帰問題がないか確認できます。React Native 0.88の正式版リリース後、SDK 58の安定版がリリースされる予定です。</description>
     </item>
   </channel>
 </rss>
