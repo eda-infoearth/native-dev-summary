@@ -1,0 +1,30 @@
+[
+  {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+    "title": "Age assurance frameworks and updates",
+    "link": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+    "pub_date": "Wed, 23 Dec 2026 09:00:45 PST",
+    "description": "UPDATE Stay up to date on age requirements Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games. To learn more, visit Age assurance frameworks and updates .",
+    "summary_ja": "年齢確認に関する法規制が地域ごとに変わり続けているため、App Storeは最新情報とリソースを提供して開発者をサポートしています。自社のアプリやゲームに適用される要件を把握するため、定期的に「Age assurance frameworks and updates」ページを確認する必要があります。",
+    "fetched_at": "2026-12-24T02:57:48.053056+00:00",
+    "fw_total_in_window": 2
+  },
+  {
+    "fw_id": "app-store",
+    "fw_name": "App Store",
+    "fw_icon": "🍎",
+    "fw_color": "#0D96F6",
+    "id": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+    "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+    "link": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+    "pub_date": "Tue, 22 Dec 2026 16:45:00 PST",
+    "description": "DEVELOPER STORY With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, Wuthering Waves is a game fine-tuned for speed. As the amnesiac Rover, players are dropped into Solaris-3 — a vast, post-apocalyptic world where foes range from packs of pint-sized Whiff Whaffs to a colossal turtle with a giant bell on its back. Version 4.0 takes players to the Wild West-inspired New Federation, with a new Resonator named Anna, a western showdown against Shadoris, 120 frames per second on iPhone 18 Pro, broader indirect lighting, MetalFX, and support for iPhone Duo. And impressively, developer Kuro Games has delivered the same sprawling adventure across iPhone, iPad, and Mac — all at the same time. We spoke with mobile rendering lead Xiao Qiang, combat des",
+    "summary_ja": "Version 4.0ではWild West風の新エリア「New Federation」が追加され、新キャラクターAnnaと大型ボスShadorisが実装されます。iPhone 18 Proで120fps、MetalFX、より高度な間接照明に対応し、iPhone、iPad、Macで同時に同じゲーム体験を提供できるよう最適化されています。",
+    "fetched_at": "2026-12-24T02:57:48.053471+00:00",
+    "fw_total_in_window": 2
+  }
+]

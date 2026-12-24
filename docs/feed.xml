@@ -5,9 +5,23 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:58:55 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:57:52 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🍎 App Store — Age assurance frameworks and updates</title>
+      <link>https://developer.apple.com/news/age-assurance-frameworks-and-updates</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/age-assurance-frameworks-and-updates</guid>
+      <pubDate>Thu, 24 Dec 2026 02:00:45 +0900</pubDate>
+      <description>年齢確認に関する法規制が地域ごとに変わり続けているため、App Storeは最新情報とリソースを提供して開発者をサポートしています。自社のアプリやゲームに適用される要件を把握するため、定期的に「Age assurance frameworks and updates」ページを確認する必要があります。</description>
+    </item>
+    <item>
+      <title>🍎 App Store — High frequency: Inside the ever-evolving world of *Wuthering Waves*</title>
+      <link>https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves</link>
+      <guid isPermaLink="true">https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves</guid>
+      <pubDate>Wed, 23 Dec 2026 09:45:00 +0900</pubDate>
+      <description>Version 4.0ではWild West風の新エリア「New Federation」が追加され、新キャラクターAnnaと大型ボスShadorisが実装されます。iPhone 18 Proで120fps、MetalFX、より高度な間接照明に対応し、iPhone、iPad、Macで同時に同じゲーム体験を提供できるよう最適化されています。</description>
+    </item>
     <item>
       <title>🦞 Crux — crux_http-v0.20.1: Merge pull request #735 from redbadger/backport/crux_http-0.20.1</title>
       <link>https://github.com/redbadger/crux/releases/tag/crux_http-v0.20.1</link>
@@ -343,20 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=nyuppv9r</guid>
       <pubDate>Sat, 19 Sep 2026 02:00:57 +0900</pubDate>
       <description>Xcode 27.1 betaが利用可能になり、iPhone Duo対応アプリ開発のための新しいリソースが提供されています。Apple Design ResourcesからFigmaおよびSketch用のiPhone Duo設計キットをダウンロードでき、複数画面サイズでのアプリ最適化に向けたワークショップが世界中で開催されています。iPhone Duo向けのカスタマイズされた体験構築に関する詳細情報は公式ドキュメントで確認できます。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Get ready with the latest beta releases</title>
-      <link>https://developer.apple.com/news/?id=rfb1rooi</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=rfb1rooi</guid>
-      <pubDate>Thu, 17 Sep 2026 02:03:39 +0900</pubDate>
-      <description>iOS 27.2、iPadOS 27.2、macOS 27.2、tvOS 27.2、visionOS 27.2、watchOS 27.2のベータ版がリリースされており、Xcode 27.2で構築・テストすることで最新SDKの機能を活用できます。10月23日にiPhone Duoが利用可能になる際はiOS 27.1が搭載され、折りたたみデザイン向けの専用機能が導入されるため、Xcode 27.1で新しいシミュレータと更新SDKを使用した開発対応が必要です。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Get your subscriptions ready for iOS 27</title>
-      <link>https://developer.apple.com/news/?id=likeohx4</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=likeohx4</guid>
-      <pubDate>Thu, 17 Sep 2026 02:02:58 +0900</pubDate>
-      <description>iOS 27では、StoreKit 2を使用して複数のサブスクリプションを1つのアプリ内課金として提供できる「Bundles」と「Suites」の新機能が追加されます。Bundlesは単一アプリ、複数アプリ、または異なる開発者のアプリ横断で複数のサブスクリプションを束ねて販売でき、Suitesは単一開発者の複数アプリで機能する1つのサブスクリプションを提供できます。これらの機能を利用するには事前にアクセスリクエストが必要で、開発者は今からStoreKit 2への対応準備を進める必要があります。</description>
     </item>
   </channel>
 </rss>
