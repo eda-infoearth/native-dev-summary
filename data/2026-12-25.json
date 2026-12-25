@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "flet",
+    "fw_name": "Flet",
+    "fw_icon": "🐟",
+    "fw_color": "#00D4AA",
+    "id": "https://flet.dev/blog/flet-v-1-2-release-announcement",
+    "title": "Flet 1.2: Fluent UI, F-Droid support and cross-platform sign-in",
+    "link": "https://flet.dev/blog/flet-v-1-2-release-announcement",
+    "pub_date": "Thu, 24 Dec 2026 00:00:00 GMT",
+    "description": "Flet 1.2.0 is here! When we added shadcn/ui in Flet 1.1 , we promised more UI choices were on the way. Here's the next one. If you've ever wanted your Python app to look like it belongs on Windows, take a look at this dashboard. That's a Flet app. You can run the dashboard yourself , change the accent color and switch between light and dark mode. There's a lot more in 1.2, especially if you're building an app that people use at their desks and take with them on their phones. Fluent UI brings Windows-style controls, themes and icons to Flet. F-Droid support lets F-Droid build your Android app from source, right down to the Python runtime. Scrolling data tables keep column headings and row labels in view as you explore a wide spreadsheet. WebView on Windows and Linux completes support for al",
+    "summary_ja": "Flet 1.2.0ではWindows風のUI/テーマ/アイコンを提供するFluent UIが追加され、デスクトップアプリの見た目が大幅に向上しました。F-Droidサポートにより、Pythonランタイムを含むAndroidアプリをソースから直接ビルド可能になりました。データテーブルのスクロール時に列ヘッダーと行ラベルを固定表示でき、WindowsとLinuxでのWebView対応も完成しました。",
+    "fetched_at": "2026-12-25T02:50:07.178739+00:00",
+    "fw_total_in_window": 1
+  }
+]

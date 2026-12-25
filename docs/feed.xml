@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:57:52 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:50:11 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🐟 Flet — Flet 1.2: Fluent UI, F-Droid support and cross-platform sign-in</title>
+      <link>https://flet.dev/blog/flet-v-1-2-release-announcement</link>
+      <guid isPermaLink="true">https://flet.dev/blog/flet-v-1-2-release-announcement</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Flet 1.2.0ではWindows風のUI/テーマ/アイコンを提供するFluent UIが追加され、デスクトップアプリの見た目が大幅に向上しました。F-Droidサポートにより、Pythonランタイムを含むAndroidアプリをソースから直接ビルド可能になりました。データテーブルのスクロール時に列ヘッダーと行ラベルを固定表示でき、WindowsとLinuxでのWebView対応も完成しました。</description>
+    </item>
     <item>
       <title>🍎 App Store — Age assurance frameworks and updates</title>
       <link>https://developer.apple.com/news/age-assurance-frameworks-and-updates</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=w4atic4c</guid>
       <pubDate>Fri, 02 Oct 2026 02:00:11 +0900</pubDate>
       <description>2027年2月1日にDeveloper ID認証局（Sub-CA）が失効するため、この認証局から発行された証明書は使用不可になります。Apple Developer Programのメンバーは、Certificate, Identifiers &amp; Profilesで失効予定の証明書を確認し、現在の認証局「Developer ID Certification Authority (G2)」から新しい証明書を生成する必要があります。新しい証明書の有効期限は2031年までですが、発行された証明書は毎年更新が必要です。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Build for iPhone Duo with new resources</title>
-      <link>https://developer.apple.com/news/?id=nyuppv9r</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=nyuppv9r</guid>
-      <pubDate>Sat, 19 Sep 2026 02:00:57 +0900</pubDate>
-      <description>Xcode 27.1 betaが利用可能になり、iPhone Duo対応アプリ開発のための新しいリソースが提供されています。Apple Design ResourcesからFigmaおよびSketch用のiPhone Duo設計キットをダウンロードでき、複数画面サイズでのアプリ最適化に向けたワークショップが世界中で開催されています。iPhone Duo向けのカスタマイズされた体験構築に関する詳細情報は公式ドキュメントで確認できます。</description>
     </item>
   </channel>
 </rss>
