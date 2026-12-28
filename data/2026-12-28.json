@@ -1,0 +1,16 @@
+[
+  {
+    "fw_id": "flet",
+    "fw_name": "Flet",
+    "fw_icon": "🐟",
+    "fw_color": "#00D4AA",
+    "id": "https://flet.dev/blog/flet-studio-3-0",
+    "title": "Flet Studio 3.0: your app gets a backend",
+    "link": "https://flet.dev/blog/flet-studio-3-0",
+    "pub_date": "Sun, 27 Dec 2026 00:00:00 GMT",
+    "description": "Flet Studio 2.0 took your app from the browser to the app stores. But an app on your phone and the same app on a friend's phone still knew nothing about each other. The moment you wanted a shared list, a sign-in screen or a chat, you were off to pick a database, rent a server, set up Google sign-in and find a safe place for API keys. Today we are releasing Flet Studio 3.0 , and your app gets a backend. It's called Cloud : a database, sign-in, file storage and AI for the apps you build in Studio. You turn it on with one click. There's no server to run and there are no API keys to copy. Let's build one ​ The best way to show it is to build an app that needs it. Here's the whole request to the agent: Make an app for our book club. Members sign in and see the upcoming meetings (book, date and ",
+    "summary_ja": "Flet Studio 3.0では、新たに「Cloud」バックエンド機能が追加され、データベース、認証、ファイルストレージ、AIが1クリックで統合できるようになりました。これまでサーバー構築やAPI キー管理が必要だった共有リスト、ログイン画面、チャット機能などが、サーバーレスで実装可能になります。開発者はバックエンド構築の手間を削減し、アプリ開発に集中できるようになります。",
+    "fetched_at": "2026-12-28T02:29:05.085197+00:00",
+    "fw_total_in_window": 1
+  }
+]

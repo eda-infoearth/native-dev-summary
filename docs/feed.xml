@@ -5,9 +5,16 @@
     <link>https://eda-infoearth.github.io/native-dev-summary</link>
     <description>React Native / Expo / Flutter / Flet / Electron / Tauri / Dioxus の最新リリース（AI日本語要約付き）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:04:06 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:29:09 +0900</lastBuildDate>
     <atom:link href="https://eda-infoearth.github.io/native-dev-summary/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>🐟 Flet — Flet Studio 3.0: your app gets a backend</title>
+      <link>https://flet.dev/blog/flet-studio-3-0</link>
+      <guid isPermaLink="true">https://flet.dev/blog/flet-studio-3-0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Flet Studio 3.0では、新たに「Cloud」バックエンド機能が追加され、データベース、認証、ファイルストレージ、AIが1クリックで統合できるようになりました。これまでサーバー構築やAPI キー管理が必要だった共有リスト、ログイン画面、チャット機能などが、サーバーレスで実装可能になります。開発者はバックエンド構築の手間を削減し、アプリ開発に集中できるようになります。</description>
+    </item>
     <item>
       <title>🐟 Flet — Flet 1.2: Fluent UI, F-Droid support and cross-platform sign-in</title>
       <link>https://flet.dev/blog/flet-v-1-2-release-announcement</link>
@@ -350,13 +357,6 @@
       <guid isPermaLink="true">https://developer.apple.com/news/?id=p6zjojqw</guid>
       <pubDate>Sat, 03 Oct 2026 01:00:19 +0900</pubDate>
       <description>macOSのフルディスクアクセス権限について、Appleは悪用を防ぐため追加の制御を導入します。ユーザーがこの強力な権限を付与する際には、より明確で明示的な同意プロセスが必須となり、バックアップアプリ以外の用途での無断アクセスが制限されます。開発者は通信アプリなど機密性の高いアプリでの不正な権限利用に注意が必要です。</description>
-    </item>
-    <item>
-      <title>🍎 App Store — Upcoming expiration of Developer ID Certification Authority (Sub-CA)</title>
-      <link>https://developer.apple.com/news/?id=w4atic4c</link>
-      <guid isPermaLink="true">https://developer.apple.com/news/?id=w4atic4c</guid>
-      <pubDate>Fri, 02 Oct 2026 02:00:11 +0900</pubDate>
-      <description>2027年2月1日にDeveloper ID認証局（Sub-CA）が失効するため、この認証局から発行された証明書は使用不可になります。Apple Developer Programのメンバーは、Certificate, Identifiers &amp; Profilesで失効予定の証明書を確認し、現在の認証局「Developer ID Certification Authority (G2)」から新しい証明書を生成する必要があります。新しい証明書の有効期限は2031年までですが、発行された証明書は毎年更新が必要です。</description>
     </item>
   </channel>
 </rss>
